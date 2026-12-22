@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishesh Dagar — AI/ML, Data Analytics &amp; Software Engineer</title>
+  <meta name="description" content="Portfolio of Vishesh Dagar — B.Tech CSDA at NSUT (2022–2026). Projects in Hybrid RAG (LLMs), SQL/BI Analytics, Java Spring Boot Backend, Time-Series Trading, and ML." />
+  <meta property="og:title" content="Vishesh Dagar — AI/ML, Data Analytics & Software Engineer" />
+  <meta property="og:description" content="NSUT CSDA '26 | Data Analytics Intern @ CredOns | Building LLM/RAG systems, SQL analytics pipelines, and resilient Java/Python backends." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://visheshdagar.github.io/" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">VD<span class="dot">.</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle light or dark theme" title="Toggle theme">☀</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-badge"><span class="live-dot"></span> Open to Entry-Level Roles · Immediate Joiner · Remote / Delhi NCR</div>
+      <h1>Hi, I'm <span class="gradient-text">Vishesh Dagar</span>.</h1>
+      <p class="hero-subtitle">
+        Computer Science &amp; Big Data Analytics undergraduate at <strong>NSUT (2022–2026)</strong>.
+        I build grounded <strong>AI/LLM systems</strong>, <strong>SQL &amp; BI analytics pipelines</strong>,
+        and resilient <strong>Python / Java backend services</strong>.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+        <a href="#resume" class="btn btn-secondary">View Resume</a>
+        <a href="https://github.com/Visheshdagar" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/vishesh-dagar-76a21b374" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <span class="metric-num">30%</span>
+          <span class="metric-label">Manual reporting time reduced at CredOns</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-num">67%</span>
+          <span class="metric-label">Net profit backtested (3.1% max drawdown)</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-num">5</span>
+          <span class="metric-label">End-to-end AI, Analytics, ML &amp; Backend builds</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-num">3</span>
+          <span class="metric-label">Live interactive browser demos</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section container">
+      <div class="section-head">
+        <h2>Experience</h2>
+        <p>Hands-on data analytics &amp; business intelligence delivery.</p>
+      </div>
+      <div class="exp-card">
+        <div class="exp-top">
+          <div>
+            <h3>Data Analytics Intern</h3>
+            <div class="exp-company">CredOns Enterprises</div>
+          </div>
+          <span class="exp-date">Apr 2025 – Aug 2025</span>
+        </div>
+        <ul class="exp-list">
+          <li>Analyzed large datasets using <strong>SQL</strong> and <strong>Excel</strong> to identify trends and support business decision-making.</li>
+          <li>Built interactive <strong>Power BI</strong> and <strong>Tableau</strong> dashboards, reducing manual reporting time by <strong>30%</strong>.</li>
+          <li>Cleaned, transformed, and validated data using <strong>Python (Pandas, NumPy)</strong> and performed EDA to support marketing and sales strategy optimization.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">SQL</span>
+          <span class="tag">Python</span>
+          <span class="tag">Pandas / NumPy</span>
+          <span class="tag">Power BI</span>
+          <span class="tag">Tableau</span>
+          <span class="tag">Excel</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-head row-between">
+        <div>
+          <h2>Featured Projects</h2>
+          <p>Production-minded builds spanning AI/LLM, SQL Analytics, Java Backend, ML, and Quant Time-Series.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="ai">AI / ML</button>
+          <button class="filter-btn" data-filter="analytics">Analytics</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card featured" data-category="ai backend">
+          <div class="project-top">
+            <span class="category-badge badge-ai">AI / LLM · RAG</span>
+            <span class="live-pill">● Live Demo</span>
+          </div>
+          <h3>DocPulse RAG — Hybrid Document QA API</h3>
+          <p>
+            FastAPI hybrid retrieval engine combining Okapi BM25, sublinear TF-IDF cosine similarity, and
+            Reciprocal Rank Fusion (RRF) with inline <code>[S1]</code> citation grounding, abstention guards,
+            optional OpenAI/Gemini synthesis, Docker, CI, and an automated evaluation harness.
+          </p>
+          <div class="project-highlight">Measured: 100% R@1 / R@3 · MRR 1.000 · ~0.13 ms avg latency · 10/10 pytest</div>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">BM25 + RRF</span><span class="tag">pytest</span><span class="tag">Docker</span>
+          </div>
+          <div class="project-links">
+            <a href="https://visheshdagar.github.io/docpulse-rag/" target="_blank" rel="noopener" class="btn-sm btn-primary">Live Demo →</a>
+            <a href="https://github.com/Visheshdagar/docpulse-rag" target="_blank" rel="noopener" class="btn-sm btn-secondary">GitHub Repo</a>
+          </div>
+        </article>
+
+        <article class="project-card featured" data-category="analytics backend">
+          <div class="project-top">
+            <span class="category-badge badge-analytics">Data Analytics · SQL</span>
+            <span class="live-pill">● Live Dashboard</span>
+          </div>
+          <h3>RetainIQ — SaaS Cohort, Funnel &amp; MRR Engine</h3>
+          <p>
+            SQL-first analytical warehouse using CTEs and window functions (<code>LAG</code>, cohort indexing,
+            funnel attribution) to compute MRR waterfall, NRR, churn segments, LTV, and Z-score anomaly detection,
+            exposed via FastAPI and a Chart.js executive BI dashboard.
+          </p>
+          <div class="project-highlight">Snapshot: $83.2k MRR · 100.1% Avg NRR · Flagged 2025-08 churn spike (z=+2.47)</div>
+          <div class="tag-row">
+            <span class="tag">SQL (CTEs)</span><span class="tag">SQLite</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Chart.js</span>
+          </div>
+          <div class="project-links">
+            <a href="https://visheshdagar.github.io/retainiq-analytics/" target="_blank" rel="noopener" class="btn-sm btn-primary">Live Dashboard →</a>
+            <a href="https://github.com/Visheshdagar/retainiq-analytics" target="_blank" rel="noopener" class="btn-sm btn-secondary">GitHub Repo</a>
+          </div>
+        </article>
+
+        <article class="project-card featured" data-category="backend">
+          <div class="project-top">
+            <span class="category-badge badge-backend">Java · Spring Boot</span>
+            <span class="live-pill">● Interactive Sim</span>
+          </div>
+          <h3>PulseQueue — Idempotent Job Queue &amp; Rate-Limiter</h3>
+          <p>
+            Resilient Java 21 + Spring Boot 3.4 REST service featuring unique <code>Idempotency-Key</code>
+            deduplication, thread-safe per-client token-bucket rate limiting (<code>HTTP 429</code> + <code>Retry-After</code>),
+            capped exponential backoff, Dead-Letter Queue replay, OpenAPI/Swagger, and JUnit 5 tests.
+          </p>
+          <div class="project-highlight">Spring Data JPA · H2 · OpenAPI · Docker · GitHub Actions Maven CI</div>
+          <div class="tag-row">
+            <span class="tag">Java 21</span><span class="tag">Spring Boot 3</span><span class="tag">JPA</span><span class="tag">JUnit 5</span><span class="tag">Docker</span>
+          </div>
+          <div class="project-links">
+            <a href="https://visheshdagar.github.io/pulsequeue-service/" target="_blank" rel="noopener" class="btn-sm btn-primary">Live Simulator →</a>
+            <a href="https://github.com/Visheshdagar/pulsequeue-service" target="_blank" rel="noopener" class="btn-sm btn-secondary">GitHub Repo</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ai analytics">
+          <div class="project-top">
+            <span class="category-badge badge-ai">Time-Series · Deep Learning</span>
+          </div>
+          <h3>Algorithmic Trading Model for BTC/USDT</h3>
+          <p>
+            CNN-based time-series forecasting model predicting BTC 6-hour closing prices paired with a
+            modified mean-reversion trading strategy, backtested across Feb 2022 – Dec 2023 historical data.
+          </p>
+          <div class="project-highlight">67% net profit · 3.1% max drawdown · Sharpe 1.03 · 52% win rate · $16,662 PnL</div>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">CNN</span><span class="tag">TensorFlow/Keras</span><span class="tag">Backtesting</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Visheshdagar/Algorithmic-Trading-Model-for-BTC_USDT" target="_blank" rel="noopener" class="btn-sm btn-secondary">GitHub Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ai analytics">
+          <div class="project-top">
+            <span class="category-badge badge-analytics">Machine Learning · Streamlit</span>
+          </div>
+          <h3>Customer Churn Prediction Pipeline</h3>
+          <p>
+            End-to-end supervised classification pipeline on Telco Customer Churn with preprocessing,
+            feature engineering, ADASYN class-imbalance handling, XGBoost modeling, ROC-AUC evaluation,
+            and interactive Streamlit deployment.
+          </p>
+          <div class="project-highlight">ROC-AUC 0.827 · Accuracy 78% · Deployed Streamlit predictor</div>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">ADASYN</span><span class="tag">Scikit-learn</span><span class="tag">Streamlit</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Visheshdagar/Customer_Churn" target="_blank" rel="noopener" class="btn-sm btn-secondary">GitHub Repo ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <h2>Technical Skills</h2>
+        <p>Core languages, ML/AI stack, analytics tooling, and CS fundamentals.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Java</span><span class="tag">C++</span><span class="tag">C</span><span class="tag">JavaScript</span><span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>AI / ML &amp; Data Science</h3>
+          <div class="tag-row">
+            <span class="tag">LLMs &amp; RAG</span><span class="tag">Scikit-learn</span><span class="tag">TensorFlow / Keras</span><span class="tag">XGBoost</span><span class="tag">Computer Vision</span><span class="tag">Time Series</span><span class="tag">RAPIDS-cuML</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Analytics &amp; BI</h3>
+          <div class="tag-row">
+            <span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Excel</span><span class="tag">Matplotlib / Seaborn</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Backend &amp; Data Systems</h3>
+          <div class="tag-row">
+            <span class="tag">FastAPI</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">MongoDB / NoSQL</span><span class="tag">Hadoop</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>CS Fundamentals</h3>
+          <div class="tag-row">
+            <span class="tag">Data Structures &amp; Algorithms</span><span class="tag">OOP</span><span class="tag">DBMS</span><span class="tag">Operating Systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section container">
+      <div class="two-col">
+        <div>
+          <div class="section-head"><h2>Education</h2></div>
+          <div class="info-card">
+            <h3>Netaji Subhas University of Technology (NSUT)</h3>
+            <p class="muted">B.Tech, Computer Science &amp; Engineering with Big Data Analytics (CSDA)</p>
+            <span class="exp-date">2022 – 2026</span>
+          </div>
+          <div class="info-card">
+            <h3>The Dev Public School (CBSE)</h3>
+            <p class="muted">Senior Secondary (2020 – 2022) · Secondary (2018 – 2020)</p>
+          </div>
+        </div>
+        <div>
+          <div class="section-head"><h2>Leadership &amp; Achievements</h2></div>
+          <div class="info-card">
+            <ul class="exp-list compact">
+              <li><strong>Vice President</strong> — Crosslinks (The Media Management Society, NSUT)</li>
+              <li><strong>ML Core Member</strong> — NSUT.AI</li>
+              <li><strong>PR Core Member</strong> — Moksha (Annual Cultural Fest of NSUT)</li>
+              <li><strong>Head Boy</strong> — The Dev Public School</li>
+              <li>Secured <strong>99 / 100</strong> in Mathematics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="section container">
+      <div class="resume-banner">
+        <div>
+          <h2>Resume Snapshot</h2>
+          <p>Clean, print-ready summary aligned with my latest GitHub repositories and CredOns internship.</p>
+        </div>
+        <div class="hero-cta">
+          <button onclick="window.print()" class="btn btn-primary">Print / Save as PDF</button>
+          <a href="mailto:vishudagar995@gmail.com" class="btn btn-secondary">Request Full PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact-card">
+        <h2>Let's Build Something Impactful</h2>
+        <p>
+          Targeting entry-level <strong>AI/ML Engineer, Data Analyst, Python/Java Developer, and SDE</strong> roles
+          at funded startups and high-growth teams (Remote or Delhi NCR).
+        </p>
+        <div class="hero-cta center">
+          <button id="copy-email-btn" class="btn btn-primary" data-email="vishudagar995@gmail.com">Copy Email: vishudagar995@gmail.com</button>
+          <a href="https://www.linkedin.com/in/vishesh-dagar-76a21b374" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>
+          <a href="https://github.com/Visheshdagar" target="_blank" rel="noopener" class="btn btn-secondary">GitHub ↗</a>
+        </div>
+        <p class="location-note">New Delhi, India · Immediate availability (0-day notice) · Authorized to work in India</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    © 2026 Vishesh Dagar · Built with clean HTML, CSS &amp; vanilla JS · Hosted on GitHub Pages
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
